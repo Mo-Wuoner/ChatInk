@@ -18,5 +18,10 @@
     "notes",
     "高亮",
     "批注"
+  ],
+  "preview": "assets/native-en.gif",
+  "screenshots": [
+    "assets/native-en.gif",
+    "assets/native-zh-CN.gif"
   ]
 }
