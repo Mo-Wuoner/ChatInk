@@ -1,0 +1,22 @@
+{
+  "id": "chatink-native",
+  "name": "ChatInk Native · 拾句",
+  "version": "0.2.1",
+  "description": "Highlight and annotate Codex conversations. 在 Codex 对话中高亮、批注和搜索。",
+  "author": "Mo-Wuoner",
+  "homepage": "https://github.com/Mo-Wuoner/ChatInk",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "main.js"
+  ],
+  "repository": "https://github.com/Mo-Wuoner/ChatInk",
+  "keywords": [
+    "Codex",
+    "highlights",
+    "notes",
+    "高亮",
+    "批注"
+  ]
+}
